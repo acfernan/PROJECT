@@ -1,0 +1,5 @@
+#!/bin/sh 
+bismark /project/stuckert/acfernan/PROJECT/humanrefgenome
+-1 1cigsmoker.fasta
+-2 2cigsmoker.fasta
+
