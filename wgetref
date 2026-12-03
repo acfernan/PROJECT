@@ -1,0 +1,4 @@
+#!/bin/sh
+wget https://nih.gov
+gunzip GCF_000001405.40_GRCh38.p14_genomic.fna.gz
+
