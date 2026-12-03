@@ -1,0 +1,2 @@
+#!/bin/sh
+datasets download genome taxon human --reference --include genome
